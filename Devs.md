@@ -1,5 +1,5 @@
 # Samuel
 # Lucas
 # Matheus
-# Eurípedes
+# [Wiki:Eurípedes](https://github.com/SamuelGomesRocha/festa-e-cia/wiki/Eurípedes)
 # Victor Hugo
